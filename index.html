@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Character Counter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Character Counter</h1>
+    <p class="sub">Count characters, words, sentences and reading time as you type.</p>
+
+    <div class="limit-row">
+      Limit
+      <select id="limit">
+        <option value="0">None</option>
+        <option value="140">Tweet (140)</option>
+        <option value="280">Post (280)</option>
+        <option value="500">Short (500)</option>
+        <option value="2000">Long (2000)</option>
+      </select>
+    </div>
+
+    <textarea id="text" placeholder="Start typing or paste your text here..."></textarea>
+    <div class="bar"><span id="bar"></span></div>
+
+    <div class="stats">
+      <div class="stat"><b id="chars">0</b><small>Characters</small></div>
+      <div class="stat"><b id="nospace">0</b><small>No spaces</small></div>
+      <div class="stat"><b id="words">0</b><small>Words</small></div>
+      <div class="stat"><b id="sent">0</b><small>Sentences</small></div>
+    </div>
+    <div class="hint" id="hint">Reading time: 0 sec</div>
+
+    <div class="actions">
+      <button class="btn" id="copy">Copy text</button>
+      <button class="btn primary" id="clear">Clear</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
